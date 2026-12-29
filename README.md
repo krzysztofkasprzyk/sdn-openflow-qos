@@ -1,7 +1,20 @@
-# SSP-2023
-Sieci Sterowane Programowo – Projekt 2023 Zapewnianie jakości obsługi pewnego (wybranego) rodzaju ruchu (Quality of Service).
+# Quality of Service in software-defined networks
 
-Twórcy:
+A team project investigating how an OpenFlow controller can handle selected traffic differently. A Mininet topology connects two hosts through four switches, while Java controller components inspect packets, install flow rules and collect statistics.
+
+## Explore the packet path
+
+[Packet extraction](kt/PacketExtractor.java) → [controller listener](kt/SdnLabListener.java) → [flow rules and queues](kt/Flows.java) → [statistics](kt/StatisticsCollector.java)
+
+## Lab setup
+
+In a Linux Mininet lab with a remote controller configured, load [the topology](topo1.py) using `sudo mn --custom topo1.py --topo mytopo --controller remote`. The Java sources belong in a Floodlight controller project under `pl.edu.agh.kt`. The topology alone does not configure the controller or switch queues.
+
+[Project report](SSP_PROJEKT_2k23.docx) · [Presentation](SSP_QOS.pptx)
+
+## Team and original lab notes
+
+
 1. Krzysztof Kasprzyk 
 2. Norbert Barczyk 
 3. Rafał Piwowarczyk 
