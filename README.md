@@ -1,6 +1,12 @@
-# Quality of Service in software-defined networks
+# OpenFlow Traffic Prioritization · SDN Lab
 
 A team project investigating how an OpenFlow controller can handle selected traffic differently. A Mininet topology connects two hosts through four switches, while Java controller components inspect packets, install flow rules and collect statistics.
+
+**Technology stack** · Java, Floodlight, OpenFlow, Python, Mininet, iperf
+
+## How it works
+
+The lab connects traffic generation to controller decisions. Generate traffic between the two virtual hosts, inspect how the controller classifies packets and compare switch statistics with the throughput reported by iperf.
 
 ## Explore the packet path
 
